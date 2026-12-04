@@ -115,15 +115,18 @@ void XO_GAME()
 
 int main()
 {
-
-    XO_GAME();
-    cout << "1.Play again!\n"
-         << "2.Exit!" << endl;
     int choice;
-    cin >> choice;
-    while (choice != 2)
+
+    do
     {
         XO_GAME();
-    }
+
+        cout << "1. Play again!\n"
+             << "2. Exit!" << endl;
+
+        cin >> choice;
+
+    } while (choice == 1);
+
     return 0;
 }
